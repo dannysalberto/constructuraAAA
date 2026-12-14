@@ -45,7 +45,7 @@ export function ServicesBento({
     <section
       id="servicios"
       aria-label="Servicios y capacidades técnicas"
-      className="border-b border-structural bg-canvas py-20 sm:py-28 lg:py-32"
+      className="scroll-mt-16 border-b border-structural bg-canvas py-16 sm:scroll-mt-[72px] sm:py-24 lg:py-32"
     >
       <div className="mx-auto max-w-[1680px] px-4 sm:px-6 lg:px-10">
         <ArchitecturalRule

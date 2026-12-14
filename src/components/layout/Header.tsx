@@ -46,11 +46,51 @@ export function Header({ site }: HeaderProps) {
     } else {
       document.body.style.overflow = "";
     }
-    return () => {
+    const handleMobileNavClick = (
+    event: React.MouseEvent<HTMLAnchorElement>,
+    href: string
+  ) => {
+    document.body.style.overflow = "";
+    setMenuOpen(false);
+    if (href.startsWith("#")) {
+      event.preventDefault();
+      const target = document.getElementById(href.slice(1));
+      if (target) {
+        requestAnimationFrame(() => {
+          target.scrollIntoView({
+            behavior: prefersReducedMotion ? "auto" : "smooth",
+            block: "start",
+          });
+        });
+      }
+    }
+  };
+
+  return () => {
       document.body.style.overflow = "";
       window.removeEventListener("keydown", handleKeyDown);
     };
   }, [menuOpen]);
+
+  const handleMobileNavClick = (
+    event: React.MouseEvent<HTMLAnchorElement>,
+    href: string
+  ) => {
+    document.body.style.overflow = "";
+    setMenuOpen(false);
+    if (href.startsWith("#")) {
+      event.preventDefault();
+      const target = document.getElementById(href.slice(1));
+      if (target) {
+        requestAnimationFrame(() => {
+          target.scrollIntoView({
+            behavior: prefersReducedMotion ? "auto" : "smooth",
+            block: "start",
+          });
+        });
+      }
+    }
+  };
 
   return (
     <>
@@ -195,7 +235,7 @@ export function Header({ site }: HeaderProps) {
                   <motion.a
                     key={item.href}
                     href={item.href}
-                    onClick={() => setMenuOpen(false)}
+                    onClick={(e) => handleMobileNavClick(e, item.href)}
                     initial={prefersReducedMotion ? false : { opacity: 0, y: 24 }}
                     animate={{ opacity: 1, y: 0 }}
                     exit={prefersReducedMotion ? undefined : { opacity: 0, y: 12 }}
@@ -220,7 +260,7 @@ export function Header({ site }: HeaderProps) {
             <div className="space-y-4 border-t border-structural pt-6">
               <a
                 href="#contacto"
-                onClick={() => setMenuOpen(false)}
+                onClick={(e) => handleMobileNavClick(e, "#contacto")}
                 className="flex w-full items-center justify-between bg-signal px-5 py-4 text-xs font-semibold uppercase tracking-[0.16em] text-canvas"
               >
                 <span>{site.hero.primaryCta}</span>

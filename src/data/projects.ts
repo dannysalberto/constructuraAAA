@@ -21,41 +21,41 @@ export const PROJECTS_DATA: ProjectItem[] = [
     areaM2: 34800,
     durationMonths: 26,
     structuralSystem:
-      "Pilonos en H de hormigón postensado con tablero mixto acero-concreto atirantado",
+      "Puente atirantado de hormigón visto y acero de alta resistencia diseñado para librar el cañón sin apoyos en el fondo.",
     materials: [
-      "Hormigón de alta resistencia f'c 55 MPa",
-      "Acero estructural ASTM A572 Gr. 50",
-      "Tirantes de torones galvanizados postensados",
-      "Apoyos elastoméricos sísmicos de alta amortiguación",
+      "Hormigón visto de alta durabilidad",
+      "Acero estructural de alta resistencia",
+      "Cables tensados con protección anticorrosión",
+      "Apoyos sísmicos de última generación",
     ],
     summary:
-      "Cruce vial de 640 metros de longitud total sobre cañón rocoso de 95 metros de profundidad, ejecutado mediante dovelas sucesivas sin cimbra al fondo del valle.",
+      "Cruce vial de 640 metros sobre un cañón de 95 metros de profundidad, construido por tramos suspendidos sin invadir el cauce natural.",
     challenge:
-      "Acceso topográfico extremo con rachas de viento superiores a 110 km/h y exigencia de impacto cero sobre el cauce natural del cañón.",
+      "Terreno montañoso de difícil acceso, vientos fuertes de más de 110 km/h y la exigencia de no afectar el entorno del cañón.",
     solution:
-      "Se diseñó un sistema de carro de avance balanceado con monitoreo topográfico robótico en tiempo real y curado térmico controlado para los pilonos principales.",
+      "Construcción por tramos avanzando desde los extremos con monitoreo constante y control de calidad en cada etapa.",
     coverImage: viaductoSierraImg.src,
     gallery: [
       {
         src: viaductoSierraImg.src,
         alt: "Vista general del Viaducto Atirantado Sierra Alta al anochecer",
         caption:
-          "Pilonos gemelos en hormigón visto y sistema atirantado simétrico.",
+          "Torres principales en hormigón visto y sistema de tirantes simétricos.",
         code: "FIG.01 / ALZADO",
       },
       {
         src: detalleHormigonAceroImg.src,
         alt: "Detalle de unión entre hormigón visto y viga de acero estructural",
         caption:
-          "Encuentro de acero estructural y concreto arquitectónico con tolerancia milimétrica.",
+          "Acabado de precisión en la unión entre concreto aparente y acero.",
         code: "FIG.02 / NODO",
       },
     ],
     specs: [
-      { label: "Claro principal", value: "210 m" },
-      { label: "Volumen de hormigón", value: "28,400 m³" },
-      { label: "Acero estructural", value: "4,120 ton" },
-      { label: "Vida útil de diseño", value: "100 años" },
+      { label: "Longitud libre", value: "210 m" },
+      { label: "Vida útil estimada", value: "100 años" },
+      { label: "Acero utilizado", value: "4,120 ton" },
+      { label: "Profundidad", value: "95 m" },
     ],
   },
   {
@@ -69,48 +69,48 @@ export const PROJECTS_DATA: ProjectItem[] = [
     areaM2: 1420,
     durationMonths: 18,
     structuralSystem:
-      "Pórticos rígidos y losas postensadas de concreto aparente con voladizo de 8.4 m",
+      "Residencia anclada directamente al acantilado con terraza en voladizo de 8.4 metros y grandes claros abiertos al océano.",
     materials: [
-      "Hormigón arquitectónico pigmentado con inhibidor salino",
-      "Acero negro pavonado con protección marina C5-M",
-      "Cristal laminado acústico Low-E de 24 mm",
-      "Travertino apomazado y latón cepillado interior",
+      "Concreto aparente resistente a la brisa marina",
+      "Acero negro con protección anticorrosiva costera",
+      "Ventanales acústicos con aislamiento térmico",
+      "Piedra travertino y detalles en latón cepillado",
     ],
     summary:
-      "Vivienda unifamiliar anclada directamente al macizo rocoso costero, con un volumen principal en voladizo que enmarca el horizonte oceánico y alberca infinita monolítica.",
+      "Vivienda unifamiliar sobre acantilado rocoso con volumen principal en voladizo hacia el mar y alberca infinita integrada.",
     challenge:
-      "Suelo de basalto fracturado, alta exposición a brisa marina agresiva y requerimiento de acabado en concreto visto sin revestimientos posteriores.",
+      "Terreno rocoso irregular, exposición directa a la salinidad marina y acabado en concreto visto sin recubrimientos adicionales.",
     solution:
-      "Anclajes activos de 14 metros en roca sólida, formulación de concreto con humo de sílice de permeabilidad ultrabaja y modulación completa de encofrados en BIM.",
+      "Anclaje profundo directo en roca sólida, mezcla especial impermeable para clima costero y diseño modular de acabados.",
     coverImage: casaFarallonImg.src,
     gallery: [
       {
         src: casaFarallonImg.src,
         alt: "Exterior de Residencia Monolítica Farallón sobre acantilado",
         caption:
-          "Voladizo de 8.4 metros en hormigón visto y espejo de agua estructural.",
+          "Terraza volada de 8.4 metros en concreto visto y alberca infinita.",
         code: "FIG.01 / VOLUMETRÍA",
       },
       {
         src: detalleInteriorResidenciaImg.src,
         alt: "Interior a doble altura de hormigón y escalera metálica en voladizo",
         caption:
-          "Estancia a doble altura con escalera flotante de acero negro y concreto aparente.",
+          "Estancia a doble altura con escalera flotante de acero y concreto aparente.",
         code: "FIG.02 / INTERIOR",
       },
       {
         src: detalleHormigonAceroImg.src,
         alt: "Detalle constructivo de concreto encofrado en madera y acero",
         caption:
-          "Detalle de veta encofrada, viga I vista y canaleta de latón cepillado.",
+          "Acabado en concreto texturizado con madera, acero visto y latón.",
         code: "FIG.03 / DETALLE",
       },
     ],
     specs: [
-      { label: "Voladizo máximo", value: "8.4 m" },
-      { label: "Anclajes en roca", value: "42 uds" },
-      { label: "Altura libre", value: "6.2 m" },
+      { label: "Terraza volada", value: "8.4 m" },
       { label: "Certificación", value: "LEED Gold" },
+      { label: "Altura interior", value: "6.2 m" },
+      { label: "Anclajes en roca", value: "42 puntos" },
     ],
   },
   {
@@ -124,41 +124,41 @@ export const PROJECTS_DATA: ProjectItem[] = [
     areaM2: 68500,
     durationMonths: 14,
     structuralSystem:
-      "Armaduras metálicas espaciales de gran luz sobre columnas compuestas y losa postensada",
+      "Nave industrial de gran altura libre de columnas intermedias, equipada con pisos de alta resistencia y zona completa de embarque.",
     materials: [
-      "Acero estructural A992 pintado electrostáticamente",
-      "Panel metálico aislado PIR de 100 mm color grafito",
-      "Losa industrial superplana con fibra metálica",
-      "Sistema integral contra incendio FM Approved",
+      "Estructura metálica prefabricada de rápida instalación",
+      "Paneles térmicos aislantes en fachada y cubierta",
+      "Piso industrial reforzado de alta planicidad",
+      "Red integral de protección contra incendios",
     ],
     summary:
-      "Plataforma logística automatizada Clase A con 52 andenes niveladores, patio de maniobras de hormigón hidráulico y centro de control administrativo integrado.",
+      "Centro logístico Clase A con 52 andenes de carga, patio de maniobras y oficinas administrativas integradas.",
     challenge:
-      "Cronograma Fast-Track de 14 meses incluyendo terracerías masivas, subestación eléctrica de 8 MVA y planicidad extrema para operación de transelevadores autónomos.",
+      "Plazo ajustado de 14 meses incluyendo nivelación del terreno, subestación eléctrica y pisos nivelados para operación automatizada.",
     solution:
-      "Prefabricación simultánea de estructura metálica en tres talleres bajo modelo IFC único y colado nocturno continuo con reglas láser automatizadas.",
+      "Fabricación simultánea de la estructura en taller y montaje continuo en obra para cumplir la entrega a tiempo.",
     coverImage: hubLogisticoNorteImg.src,
     gallery: [
       {
         src: hubLogisticoNorteImg.src,
         alt: "Fachada exterior del Hub Logístico Intermodal Norte al anochecer",
         caption:
-          "Envolvente metálica grafito, cerchas expuestas y zona de andenes.",
+          "Fachada metálica en tono grafito y zona de andenes de carga.",
         code: "FIG.01 / FACHADA",
       },
       {
         src: plantaEnsambleVanguardImg.src,
         alt: "Nave interior de gran luz con piso pulido y marcos de acero",
         caption:
-          "Nave interior libre de columnas intermedias y piso de alta planicidad.",
+          "Interior amplio sin columnas intermedias y piso industrial pulido.",
         code: "FIG.02 / NAVE",
       },
     ],
     specs: [
-      { label: "Altura libre interior", value: "14.5 m" },
-      { label: "Capacidad de losa", value: "8 ton/m²" },
-      { label: "Andenes equipados", value: "52 uds" },
-      { label: "Planicidad", value: "FF68 / FL47" },
+      { label: "Altura libre", value: "14.5 m" },
+      { label: "Andenes de carga", value: "52 uds" },
+      { label: "Capacidad de piso", value: "8 ton/m²" },
+      { label: "Entrega", value: "14 meses" },
     ],
   },
   {
@@ -172,41 +172,41 @@ export const PROJECTS_DATA: ProjectItem[] = [
     areaM2: 29400,
     durationMonths: 28,
     structuralSystem:
-      "Núcleo central rígido de hormigón armado con exoesqueleto perimetral y amortiguadores viscosos",
+      "Edificio vertical con estructura exterior a la vista que libera el interior para lograr departamentos amplios y sin columnas.",
     materials: [
-      "Concreto arquitectónico entintado carbón f'c 45 MPa",
-      "Barandales y balcones de acero anodizado negro",
-      "Plafones exteriores de latón cepillado arquitectónico",
-      "Aislamiento acústico flotante en entrepisos",
+      "Concreto aparente entintado en tono carbón",
+      "Balcones y herrería de acero anodizado negro",
+      "Detalles exteriores en latón cepillado",
+      "Aislamiento acústico entre niveles",
     ],
     summary:
-      "Edificio residencial de 24 niveles y 5 sótanos de excavación profunda con exoesqueleto portante visto que libera por completo las plantas interiores de columnas.",
+      "Torre residencial de 24 niveles y 5 sótanos de estacionamiento, con diseño contemporáneo y plantas interiores abiertas.",
     challenge:
-      "Zona sísmica de alta exigencia y predio urbano compacto rodeado de edificaciones patrimoniales colindantes.",
+      "Construir en un terreno urbano compacto rodeado de edificios existentes, garantizando máxima seguridad sísmica.",
     solution:
-      "Muro Milán perimetral instrumentado con inclinómetros digitales y sistema dual con disipadores viscosos calibrados mediante análisis sísmico tiempo-historia.",
+      "Excavación profunda con muros de contención perimetrales y sistema de amortiguación sísmica de alto desempeño.",
     coverImage: torreMonolitoImg.src,
     gallery: [
       {
         src: torreMonolitoImg.src,
         alt: "Vista contrapicada de la fachada brutalista de Torre Residencial Monolito 24",
         caption:
-          "Exoesqueleto en hormigón carbón y balcones en voladizo con iluminación cálida.",
+          "Fachada en concreto carbón con balcones amplios e iluminación cálida.",
         code: "FIG.01 / EXOESQUELETO",
       },
       {
         src: detalleInteriorResidenciaImg.src,
         alt: "Interior penthouse de doble altura en Torre Monolito",
         caption:
-          "Penthouse en doble altura con carpintería de acero negro y luz rasante.",
+          "Penthouse a doble altura con ventanales de acero negro y luz natural.",
         code: "FIG.02 / PENTHOUSE",
       },
     ],
     specs: [
-      { label: "Niveles sobre rasante", value: "24 pisos" },
-      { label: "Sótanos estructurales", value: "5 niveles" },
-      { label: "Unidades residenciales", value: "76 lofts" },
-      { label: "Deriva sísmica máx.", value: "< 0.008" },
+      { label: "Niveles", value: "24 pisos" },
+      { label: "Unidades", value: "76 lofts" },
+      { label: "Sótanos", value: "5 niveles" },
+      { label: "Seguridad", value: "Alta sismicidad" },
     ],
   },
   {
@@ -220,41 +220,41 @@ export const PROJECTS_DATA: ProjectItem[] = [
     areaM2: 46200,
     durationMonths: 32,
     structuralSystem:
-      "Presa de contrafuertes masivos de hormigón compactado con rodillo y compuertas radiales",
+      "Presa de concreto masivo con cuatro compuertas de control hidráulico y pasarelas de operación.",
     materials: [
-      "Hormigón masivo de bajo calor de hidratación",
-      "Compuertas de acero inoxidable dúplex 2205",
-      "Pasarelas en voladizo de acero galvanizado pesado",
-      "Inyecciones de consolidación epóxica en roca",
+      "Concreto de alta durabilidad para obras hidráulicas",
+      "Compuertas de acero inoxidable de uso pesado",
+      "Pasarelas y barandales de acero galvanizado",
+      "Sellado impermeable en cimentación rocosa",
     ],
     summary:
-      "Obra hidráulica de control de avenidas y generación limpia con cuatro vanos de descarga, puente grúa de maniobras y galería interna de auscultación.",
+      "Obra hidráulica para control de crecidas y generación de energía limpia con cuatro compuertas principales y área de maniobras.",
     challenge:
-      "Control térmico en colados masivos de concreto para evitar fisuración por retracción y desvío temporal del caudal durante dos temporadas de lluvia.",
+      "Trabajar en el cauce del río durante dos temporadas de lluvia manteniendo la calidad del concreto en grandes volúmenes.",
     solution:
-      "Planta dosificadora con hielo en escamas en sitio, red de serpentines de enfriamiento y modelación CFD validada en laboratorio hidráulico.",
+      "Desvío temporal controlado del río y enfriamiento del concreto en sitio para evitar grietas durante el fraguado.",
     coverImage: centralHidraulicaSurImg.src,
     gallery: [
       {
         src: centralHidraulicaSurImg.src,
         alt: "Contrafuertes de hormigón y compuertas de Central Hidráulica Sur",
         caption:
-          "Cuatro vanos de vertedero en concreto masivo y pasarelas técnicas de acero.",
+          "Cuatro compuertas de vertedero en concreto y pasarelas de acero.",
         code: "FIG.01 / VERTEDERO",
       },
       {
         src: detalleHormigonAceroImg.src,
         alt: "Detalle estructural de muro de hormigón y viga metálica",
         caption:
-          "Control de juntas de expansión y anclajes metálicos embebidos.",
+          "Unión limpia entre muros de concreto y vigas metálicas.",
         code: "FIG.02 / JUNTA",
       },
     ],
     specs: [
-      { label: "Caudal de diseño", value: "3,200 m³/s" },
-      { label: "Concreto masivo", value: "94,000 m³" },
-      { label: "Altura de cortina", value: "58 m" },
-      { label: "Sensores activos", value: "164 pts" },
+      { label: "Altura de presa", value: "58 m" },
+      { label: "Capacidad", value: "3,200 m³/s" },
+      { label: "Compuertas", value: "4 principales" },
+      { label: "Monitoreo", value: "164 sensores" },
     ],
   },
   {
@@ -268,41 +268,41 @@ export const PROJECTS_DATA: ProjectItem[] = [
     areaM2: 41000,
     durationMonths: 16,
     structuralSystem:
-      "Pórticos rígidos de alma llena con puentes grúa de 40 toneladas y lucernarios en diente de sierra",
+      "Nave industrial con estructura metálica para grúas de carga pesada y cubierta con iluminación natural.",
     materials: [
-      "Acero estructural laminado en caliente A572",
-      "Piso industrial densificado con litio y cuarzo",
-      "Lucernarios de policarbonato celular de control solar",
-      "Mezzanine técnico en losacero compuesta",
+      "Estructura de acero de alta capacidad",
+      "Piso industrial pulido resistente al desgaste",
+      "Tragaluces de control solar en cubierta",
+      "Mezzanine metálico para áreas operativas",
     ],
     summary:
-      "Nave de manufactura de precisión con iluminación cenital natural calibrada, infraestructura de aire comprimido en anillo y tres líneas de puentes grúa de servicio pesado.",
+      "Planta de manufactura de precisión con abundante luz natural y tres líneas de grúas para equipo pesado.",
     challenge:
-      "Soportar cargas dinámicas de puentes grúa de 40 toneladas manteniendo cero vibración transmitida hacia las celdas de metrología láser adyacentes.",
+      "Evitar que las vibraciones de las grúas de 40 toneladas afectaran las áreas de medición de precisión.",
     solution:
-      "Cimentaciones desacopladas con juntas elastoméricas de aislamiento vibratorio y vigas carril calibradas mediante estación total láser.",
+      "Cimentaciones independientes con aislamiento antivibración para proteger los equipos sensibles.",
     coverImage: plantaEnsambleVanguardImg.src,
     gallery: [
       {
         src: plantaEnsambleVanguardImg.src,
         alt: "Interior de Planta de Ensamble Vanguard Tech con pórticos oscuros y lucernarios",
         caption:
-          "Pórticos de acero oscuro, iluminación cenital y losa densificada de alto tránsito.",
+          "Interior de acero oscuro con iluminación natural y piso pulido.",
         code: "FIG.01 / INTERIOR",
       },
       {
         src: hubLogisticoNorteImg.src,
         alt: "Vista exterior nocturna de nave industrial y patio logístico",
         caption:
-          "Fachada de embarque y vialidad perimetral de concreto hidráulico.",
+          "Fachada de embarque y patio perimetral de concreto.",
         code: "FIG.02 / EXTERIOR",
       },
     ],
     specs: [
-      { label: "Puentes grúa", value: "3 × 40 ton" },
-      { label: "Claro transversal", value: "38 m" },
-      { label: "Iluminación natural", value: "+62% ahorro" },
-      { label: "Subestación", value: "12 MVA" },
+      { label: "Capacidad grúas", value: "3 × 40 ton" },
+      { label: "Ahorro de luz", value: "+62% natural" },
+      { label: "Ancho libre", value: "38 m" },
+      { label: "Entrega", value: "16 meses" },
     ],
   },
 ];

@@ -130,18 +130,18 @@ export function PortfolioSection({
     <section
       id="obras"
       aria-label="Portafolio de obras ejecutadas"
-      className="border-b border-structural bg-elevated/40 py-20 sm:py-28 lg:py-32"
+      className="scroll-mt-16 border-b border-structural bg-elevated/50 py-16 sm:scroll-mt-[72px] sm:py-24 lg:py-32"
     >
       <div className="mx-auto max-w-[1680px] px-4 sm:px-6 lg:px-10">
         <ArchitecturalRule
           index="02 / PORTAFOLIO"
           eyebrow="OBRAS EJECUTADAS"
           title="Arquitectura e ingeniería comprobada en campo."
-          subtitle="Selecciona cualquier expediente para inspeccionar su sistema estructural, materiales, galería interna y parámetros de ejecución."
+          subtitle="Explora algunos de nuestros proyectos terminados, sus espacios, materiales y tiempos de entrega."
           rightMeta={
             <span className="inline-flex items-center gap-2">
               <MoveHorizontal className="h-3.5 w-3.5 text-brass" aria-hidden="true" />
-              ARRASTRA O NAVEGA EL CATÁLOGO
+              DESLIZA PARA VER MÁS OBRAS
             </span>
           }
         />
@@ -168,7 +168,7 @@ export function PortfolioSection({
                   role="tab"
                   aria-selected={isActive}
                   onClick={() => setActiveFilter(filter)}
-                  className={`relative cursor-pointer px-4 py-2.5 text-xs font-medium uppercase tracking-[0.14em] transition-colors ${
+                  className={`relative cursor-pointer px-3 py-2 text-xs font-medium uppercase tracking-[0.12em] transition-colors sm:px-4 sm:py-2.5 sm:tracking-[0.14em] ${
                     isActive ? "text-canvas" : "border border-structural bg-canvas text-ash hover:text-ink"
                   }`}
                 >
@@ -268,7 +268,6 @@ export function PortfolioSection({
           {filteredProjects.map((project) => (
             <motion.article
               key={project.id}
-              layout={!prefersReducedMotion}
               initial={prefersReducedMotion ? false : { opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
@@ -289,11 +288,8 @@ export function PortfolioSection({
                   className="absolute inset-0 bg-gradient-to-t from-canvas/80 via-transparent to-canvas/25"
                 />
 
-                {/* Technical Overlays */}
+                {/* Category & Year Overlays */}
                 <div className="mono-tech absolute left-4 top-4 flex items-center gap-2">
-                  <span className="border border-structural bg-canvas/85 px-2.5 py-1 text-[10px] font-medium text-signal backdrop-blur-sm">
-                    {project.code}
-                  </span>
                   <span className="border border-structural bg-canvas/85 px-2.5 py-1 text-[10px] uppercase tracking-[0.14em] text-ink backdrop-blur-sm">
                     {project.category}
                   </span>
@@ -305,7 +301,7 @@ export function PortfolioSection({
               </div>
 
               {/* Card Editorial Content */}
-              <div className="flex flex-1 flex-col justify-between p-6 sm:p-7">
+              <div className="flex flex-1 flex-col justify-between p-5 sm:p-7">
                 <div>
                   <p className="mono-tech text-[11px] uppercase tracking-[0.14em] text-ash">
                     {project.location}
@@ -332,7 +328,7 @@ export function PortfolioSection({
                     <div className="h-6 w-px bg-structural" aria-hidden="true" />
                     <div>
                       <span className="block text-[10px] uppercase tracking-[0.12em] text-ash">
-                        Ejecución
+                        Duración
                       </span>
                       <span className="font-medium text-brass">
                         {project.durationMonths} meses
@@ -346,7 +342,7 @@ export function PortfolioSection({
                     onClick={() => handleCardOpen(project)}
                     className="inline-flex cursor-pointer items-center gap-2 border border-structural bg-elevated px-4 py-2.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-ink transition-colors group-hover:border-signal group-hover:bg-signal group-hover:text-canvas"
                   >
-                    <span>Ver expediente</span>
+                    <span>Ver proyecto</span>
                     <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </button>
                 </div>

@@ -73,9 +73,6 @@ export function ProjectDrawer({
             {/* Top Sticky Header */}
             <div className="flex items-center justify-between border-b border-structural bg-canvas/90 px-5 py-4 backdrop-blur-md sm:px-7">
               <div className="flex items-center gap-3">
-                <span className="mono-tech border border-structural bg-elevated px-2.5 py-1 text-[11px] font-medium text-signal">
-                  {project.code}
-                </span>
                 <span className="mono-tech text-[11px] uppercase tracking-[0.16em] text-brass">
                   {project.category} · {project.year}
                 </span>
@@ -106,8 +103,6 @@ export function ProjectDrawer({
                   <MapPin className="h-3.5 w-3.5 text-brass" aria-hidden="true" />
                   {project.location}
                 </span>
-                <span className="text-structural">|</span>
-                <span>{project.coordinates}</span>
               </div>
 
               {/* Internal Interactive Gallery */}
@@ -119,9 +114,6 @@ export function ProjectDrawer({
                       alt={activeImage.alt}
                       className="h-full w-full object-cover"
                     />
-                    <div className="mono-tech absolute bottom-3 left-3 border border-structural bg-canvas/85 px-2.5 py-1 text-[10px] uppercase tracking-[0.16em] text-brass backdrop-blur-sm">
-                      {activeImage.code}
-                    </div>
                   </div>
                   <div className="border-t border-structural px-4 py-3 text-xs text-ash">
                     {activeImage.caption}
@@ -198,22 +190,22 @@ export function ProjectDrawer({
                 ))}
               </div>
 
-              {/* Structural System */}
+              {/* Key Project Highlights */}
               <div className="mt-6 border border-structural bg-canvas p-5">
                 <div className="mono-tech mb-2 flex items-center gap-2 text-[11px] uppercase tracking-[0.16em] text-brass">
                   <Layers className="h-3.5 w-3.5 text-signal" aria-hidden="true" />
-                  Sistema Estructural
+                  Resumen de la obra
                 </div>
                 <p className="text-sm leading-relaxed text-ink">
                   {project.structuralSystem}
                 </p>
               </div>
 
-              {/* Challenge & Engineering Solution */}
+              {/* Challenge & Solution */}
               <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 <div className="border border-structural bg-canvas/60 p-4">
                   <h4 className="mono-tech text-[10px] uppercase tracking-[0.16em] text-ash">
-                    Reto de ingeniería
+                    El reto
                   </h4>
                   <p className="mt-2 text-xs leading-relaxed text-ink/90">
                     {project.challenge}
@@ -221,7 +213,7 @@ export function ProjectDrawer({
                 </div>
                 <div className="border border-structural bg-canvas/60 p-4">
                   <h4 className="mono-tech text-[10px] uppercase tracking-[0.16em] text-signal">
-                    Solución constructiva
+                    Nuestra solución
                   </h4>
                   <p className="mt-2 text-xs leading-relaxed text-ink/90">
                     {project.solution}
@@ -229,10 +221,10 @@ export function ProjectDrawer({
                 </div>
               </div>
 
-              {/* Materials Specification */}
+              {/* Materials & Finishes */}
               <div className="mt-6">
                 <h4 className="mono-tech mb-3 text-[11px] uppercase tracking-[0.16em] text-brass">
-                  Materiales y especificaciones principales
+                  Materiales y acabados
                 </h4>
                 <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
                   {project.materials.map((material) => (
@@ -249,26 +241,12 @@ export function ProjectDrawer({
                   ))}
                 </ul>
               </div>
-
-              {/* Remaining technical specs */}
-              <div className="mt-6 grid grid-cols-2 gap-px border border-structural bg-hairline">
-                {project.specs.slice(2).map((spec) => (
-                  <div key={spec.label} className="bg-canvas px-4 py-3">
-                    <span className="mono-tech block text-[10px] uppercase tracking-[0.14em] text-ash">
-                      {spec.label}
-                    </span>
-                    <span className="mono-tech mt-1 block text-sm font-medium text-ink">
-                      {spec.value}
-                    </span>
-                  </div>
-                ))}
-              </div>
             </div>
 
             {/* Sticky Bottom CTA */}
             <div className="flex flex-wrap items-center justify-between gap-3 border-t border-structural bg-canvas px-5 py-4 sm:px-7">
               <span className="mono-tech text-[11px] uppercase tracking-[0.14em] text-ash">
-                ¿Proyecto de escala similar?
+                ¿Tienes un proyecto similar?
               </span>
               <button
                 id="drawer-quote-similar"
