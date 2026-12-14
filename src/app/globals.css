@@ -1,0 +1,198 @@
+@import "tailwindcss";
+
+:root {
+  /* Core architectural dark-mode palette */
+  --bg-base: #0b0c0e;
+  --bg-elevated: #121418;
+  --bg-surface: #181b20;
+  --bg-glass: rgba(11, 12, 14, 0.78);
+
+  /* Exposed structural grid lines */
+  --border-structural: rgba(255, 255, 255, 0.12);
+  --border-structural-strong: rgba(255, 255, 255, 0.26);
+
+  /* Typography contrast tokens (WCAG AA+) */
+  --text-primary: #f4f2ed;
+  --text-secondary: #9ca0a8;
+  --text-muted: #767b84;
+
+  /* Tactile construction accents */
+  --accent-signal: #e85d2a;
+  --accent-signal-hover: #f26c3a;
+  --accent-brass: #c9a96e;
+
+  /* Motion physics */
+  --ease-architectural: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@theme inline {
+  --color-canvas: var(--bg-base);
+  --color-elevated: var(--bg-elevated);
+  --color-surface: var(--bg-surface);
+  --color-ink: var(--text-primary);
+  --color-ash: var(--text-secondary);
+  --color-signal: var(--accent-signal);
+  --color-signal-hover: var(--accent-signal-hover);
+  --color-brass: var(--accent-brass);
+  --color-hairline: var(--border-structural);
+
+  --font-display: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
+html {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  scroll-behavior: smooth;
+  color-scheme: dark;
+  overflow-x: clip;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+  position: relative;
+}
+
+/* Subtle honed-concrete tactile grain over dark surfaces */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 40;
+  opacity: 0.028;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Architectural XXL Display Typography */
+.display-xxl {
+  font-family: var(--font-display);
+  font-size: clamp(3.15rem, 8.8vw, 9.25rem);
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  font-weight: 700;
+}
+
+.display-section {
+  font-family: var(--font-display);
+  font-size: clamp(2.15rem, 5vw, 4.75rem);
+  line-height: 0.94;
+  letter-spacing: -0.035em;
+  font-weight: 600;
+}
+
+.display-footer {
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 8.2vw, 10.2rem);
+  line-height: 0.88;
+  letter-spacing: -0.045em;
+  font-weight: 700;
+}
+
+/* Technical Monospace Data */
+.mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Exposed structural border helpers */
+.border-structural {
+  border-color: var(--border-structural);
+}
+
+/* Tactile concrete surface elevation */
+.surface-concrete {
+  background: linear-gradient(
+    180deg,
+    rgba(24, 27, 32, 0.94) 0%,
+    rgba(18, 20, 24, 0.98) 100%
+  );
+}
+
+/* High-visibility keyboard focus ring (WCAG AA/AAA) */
+:focus-visible {
+  outline: 2px solid var(--accent-signal);
+  outline-offset: 2px;
+}
+
+/* Custom architectural scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-base);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #272b33;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-signal);
+}
+
+/* Hide native scrollbar on custom horizontal carousel tracks */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom range slider for quote m² estimator */
+input[type="range"].aaa-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].aaa-range::-webkit-slider-runnable-track {
+  height: 2px;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+input[type="range"].aaa-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  background: var(--accent-signal);
+  border: 2px solid var(--text-primary);
+  margin-top: -8px;
+  transition: transform 0.18s var(--ease-architectural);
+}
+
+input[type="range"].aaa-range::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+input[type="range"].aaa-range::-moz-range-track {
+  height: 2px;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+input[type="range"].aaa-range::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 0;
+  background: var(--accent-signal);
+  border: 2px solid var(--text-primary);
+}
